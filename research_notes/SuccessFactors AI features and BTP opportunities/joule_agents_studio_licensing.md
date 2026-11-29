@@ -67,7 +67,7 @@ As of the 26 Nov 2026 capability list, SAP delivers about 153 SuccessFactors use
 ## 2. Which HR Joule Agents and Joule Assistants has SAP announced or shipped, and which are GA, restricted, or planned?
 
 ### Takeaway
-SAP's HR agent story has gone through three framings. First came a single GA agent (Performance and Goals, Nov 2025). Then four "Joule Agents" were announced for May 2026 (Jan 2026). From Sapphire (May 2026) onward the model is domain **Joule Assistants** that orchestrate many agents: SAP Learning lists 14 HR assistants with about 70 agent names. As of 1 Nov 2026, SAP marks 9 assistants (HR Operations, Career & Talent Development, HR Service, HR System, Learning, Onboarding, Payroll, Performance & Goals, Recruiting/Winston) and about 25 agents as "available". SAP's "available" label merges restricted availability (RA/Early Adopter Care) with phased GA. People Intelligence, Compensation, Workforce Planning, Workforce Management and Workforce Upskilling remain roadmap items. Assistants are not priced. Agents are metered at 0.02 (standard) or 0.05 (advanced) AI Units per action.
+SAP's HR agent story has gone through three framings. First came a single GA agent (Performance and Goals, Nov 2025). Then four "Joule Agents" were announced for May 2026 (Jan 2026). From Sapphire (May 2026) onward the model is domain **Joule Assistants** that orchestrate many agents: SAP Learning lists 14 HR assistants with about 75 unique agent names (some agents serve several assistants). As of 1 Nov 2026, SAP marks 9 assistants (HR Operations, Career & Talent Development, HR Service, HR System, Learning, Onboarding, Payroll, Performance & Goals, Recruiting/Winston) and about 19 unique agents as "available" (my count). SAP's "available" label merges restricted availability (RA/Early Adopter Care) with phased GA. People Intelligence, Compensation, Workforce Planning, Workforce Management and Workforce Upskilling remain roadmap items. Assistants are not priced. Agents are metered at 0.02 (standard) or 0.05 (advanced) AI Units per action.
 
 ### Cited Findings
 
@@ -400,7 +400,7 @@ Joule supports 14 languages beyond US English (Czech, Italian and Turkish in pre
 
 ### Takeaway
 For SuccessFactors, the near-term roadmap (late 2026 to 2027) covers three things:
-- Finishing the assistant and agent catalogue: People Intelligence, Compensation, Workforce Planning, Workforce Management and Workforce Upskilling assistants, plus about 45 not-yet-available agents.
+- Finishing the assistant and agent catalogue: People Intelligence, Compensation, Workforce Planning, Workforce Management and Workforce Upskilling assistants, plus about 55 not-yet-available agent names (my count from SAP Learning).
 - Governance and admin assistants: a Governance Assistant in Q4 2026 and an Access Governance & Security Assistant in Q1 2027.
 - Platform pieces for builders: bidirectional A2A, the Enterprise AI Gateway, n8n, Business Data Cloud integration, external MCP/API support in Joule Studio, and agent access policies.
 
