@@ -10,6 +10,8 @@ Research briefing and team plan for the Gen AI engineering team: what the "auton
 |---|---|
 | `reports/Autonomous enterprise concepts and roadmap.md` | The full research report: about 14,650 words with 223 linked sources |
 | `research_notes/Autonomous enterprise concepts and roadmap/` | Notes from the six research streams: definitions and market, agent architecture and protocols, data/evals/AgentOps, governance/security/regulation, adoption evidence, and implementation and team skills |
+| `reports/SuccessFactors AI features and BTP opportunities.md` | A second report (not on the site): the AI features in SAP SuccessFactors as of November 2026, which ones are worth rebuilding on SAP BTP, and twelve missing features to build with Joule or SAP AI services. About 10,500 words with 175 linked sources |
+| `research_notes/SuccessFactors AI features and BTP opportunities/` | Notes from its six research streams: recruiting and core HR AI, talent and skills AI, Joule and licensing, BTP AI services, competitor gaps, and custom builds and regulation |
 | `site/` | Page template (`template.html`) and build script (`build.mjs`) |
 | `.github/workflows/publish-site.yml` | Publishes the site automatically |
 
